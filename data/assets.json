@@ -1,0 +1,1392 @@
+{
+  "images": {
+    "candyman-1": {
+      "alt": "Candyman 1",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/candyman-1-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 44766
+      },
+      "detail": {
+        "src": "assets/images/candyman-1-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 80554
+      },
+      "sourcePath": "Cine de Terror (afiches)/Candyman 1.jpg"
+    },
+    "candyman-2": {
+      "alt": "Candyman 2",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/candyman-2-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 90156
+      },
+      "detail": {
+        "src": "assets/images/candyman-2-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 167486
+      },
+      "sourcePath": "Cine de Terror (afiches)/Candyman 2.jpg"
+    },
+    "halloween-2": {
+      "alt": "Halloween 2",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/halloween-2-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 38016
+      },
+      "detail": {
+        "src": "assets/images/halloween-2-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 67624
+      },
+      "sourcePath": "Cine de Terror (afiches)/Halloween 2.jpg"
+    },
+    "hellraiser": {
+      "alt": "Hellraiser",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/hellraiser-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 89210
+      },
+      "detail": {
+        "src": "assets/images/hellraiser-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 174694
+      },
+      "sourcePath": "Cine de Terror (afiches)/Hellraiser.jpg"
+    },
+    "it": {
+      "alt": "It",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/it-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 21218
+      },
+      "detail": {
+        "src": "assets/images/it-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 39592
+      },
+      "sourcePath": "Cine de Terror (afiches)/It.jpg"
+    },
+    "nightmare-on-elm-street": {
+      "alt": "Nightmare on Elm Street",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/nightmare-on-elm-street-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 54372
+      },
+      "detail": {
+        "src": "assets/images/nightmare-on-elm-street-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 97862
+      },
+      "sourcePath": "Cine de Terror (afiches)/Nightmare on Elm Street.jpg"
+    },
+    "the-texas": {
+      "alt": "The texas...",
+      "width": 595,
+      "height": 842,
+      "thumb": {
+        "src": "assets/images/the-texas-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 74588
+      },
+      "detail": {
+        "src": "assets/images/the-texas-detail.webp",
+        "width": 595,
+        "height": 842,
+        "bytes": 132374
+      },
+      "sourcePath": "Cine de Terror (afiches)/The texas....jpg"
+    },
+    "brutalismo-luzbelito": {
+      "alt": "Brutalismo Luzbelito",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/brutalismo-luzbelito-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 51420
+      },
+      "detail": {
+        "src": "assets/images/brutalismo-luzbelito-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 266038
+      },
+      "sourcePath": "Brutalismo/Brutalismo Luzbelito.png"
+    },
+    "brutalismo-oktubre": {
+      "alt": "Brutalismo Oktubre",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/brutalismo-oktubre-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 86426
+      },
+      "detail": {
+        "src": "assets/images/brutalismo-oktubre-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 530472
+      },
+      "sourcePath": "Brutalismo/Brutalismo Oktubre.png"
+    },
+    "etiqueta-de-vino": {
+      "alt": "Etiqueta de vino",
+      "width": 1300,
+      "height": 1416,
+      "thumb": {
+        "src": "assets/images/etiqueta-de-vino-thumb.webp",
+        "width": 588,
+        "height": 640,
+        "bytes": 64124
+      },
+      "detail": {
+        "src": "assets/images/etiqueta-de-vino-detail.webp",
+        "width": 1300,
+        "height": 1416,
+        "bytes": 214432
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Etiqueta de vino.png"
+    },
+    "etiqueta-whisky": {
+      "alt": "Etiqueta whisky",
+      "width": 3329,
+      "height": 3328,
+      "thumb": {
+        "src": "assets/images/etiqueta-whisky-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 39664
+      },
+      "detail": {
+        "src": "assets/images/etiqueta-whisky-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 137544
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Etiqueta whisky.png"
+    },
+    "flyer-evento-literario": {
+      "alt": "Flyer evento literario",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/flyer-evento-literario-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 40508
+      },
+      "detail": {
+        "src": "assets/images/flyer-evento-literario-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 127436
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Flyer evento literario.png"
+    },
+    "carnal-10-8-2014-insta-2": {
+      "alt": "Carnal 10-8-2014 Insta 2",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/carnal-10-8-2014-insta-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 122036
+      },
+      "detail": {
+        "src": "assets/images/carnal-10-8-2014-insta-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 453966
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Carnal 10-8-2014 Insta 2.jpg"
+    },
+    "festival-solidario-feed-ig": {
+      "alt": "Festival solidario - feed IG",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/festival-solidario-feed-ig-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 74000
+      },
+      "detail": {
+        "src": "assets/images/festival-solidario-feed-ig-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 242398
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Festival solidario - feed IG.png"
+    },
+    "flyer-colombo": {
+      "alt": "flyer colombo",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/flyer-colombo-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 37756
+      },
+      "detail": {
+        "src": "assets/images/flyer-colombo-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 123306
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/flyer colombo.png"
+    },
+    "luciller-1-3-25-4": {
+      "alt": "luciller 1-3-25 4",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/luciller-1-3-25-4-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 38740
+      },
+      "detail": {
+        "src": "assets/images/luciller-1-3-25-4-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 113686
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/luciller 1-3-25 4.jpg"
+    },
+    "rincon-2-9-23-2": {
+      "alt": "Rincon 2-9-23 2",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/rincon-2-9-23-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 47326
+      },
+      "detail": {
+        "src": "assets/images/rincon-2-9-23-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 115112
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Rincon 2-9-23 2.jpg"
+    },
+    "rincon-8-12-23-feed": {
+      "alt": "Rincon 8-12-23 feed",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/rincon-8-12-23-feed-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 40488
+      },
+      "detail": {
+        "src": "assets/images/rincon-8-12-23-feed-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 108256
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Rincon 8-12-23 feed.jpg"
+    },
+    "rodney-24-6-22": {
+      "alt": "Rodney 24-6-22",
+      "width": 2839,
+      "height": 4000,
+      "thumb": {
+        "src": "assets/images/rodney-24-6-22-thumb.webp",
+        "width": 454,
+        "height": 640,
+        "bytes": 75424
+      },
+      "detail": {
+        "src": "assets/images/rodney-24-6-22-detail.webp",
+        "width": 1136,
+        "height": 1600,
+        "bytes": 317894
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Rodney 24-6-22.jpg"
+    },
+    "rodney-5-5-22-3": {
+      "alt": "Rodney 5-5-22 3",
+      "width": 2839,
+      "height": 4000,
+      "thumb": {
+        "src": "assets/images/rodney-5-5-22-3-thumb.webp",
+        "width": 454,
+        "height": 640,
+        "bytes": 54854
+      },
+      "detail": {
+        "src": "assets/images/rodney-5-5-22-3-detail.webp",
+        "width": 1136,
+        "height": 1600,
+        "bytes": 227254
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Rodney 5-5-22 3.jpg"
+    },
+    "show-360-4": {
+      "alt": "Show 360 4",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/show-360-4-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 52796
+      },
+      "detail": {
+        "src": "assets/images/show-360-4-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 211848
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Show 360 4.jpg"
+    },
+    "vertebral-insta-26-10-2": {
+      "alt": "Vertebral insta 26-10 2",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/vertebral-insta-26-10-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 85210
+      },
+      "detail": {
+        "src": "assets/images/vertebral-insta-26-10-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 313238
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Vertebral insta 26-10 2.jpg"
+    },
+    "amores-al-viento-2": {
+      "alt": "Amores al viento 2",
+      "width": 2480,
+      "height": 3508,
+      "thumb": {
+        "src": "assets/images/amores-al-viento-2-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 32252
+      },
+      "detail": {
+        "src": "assets/images/amores-al-viento-2-detail.webp",
+        "width": 1131,
+        "height": 1600,
+        "bytes": 155484
+      },
+      "sourcePath": "fotomontajes/Amores al viento 2.jpg"
+    },
+    "club-atletico-pirana": {
+      "alt": "Club Atlético Piraña",
+      "width": 3300,
+      "height": 4609,
+      "thumb": {
+        "src": "assets/images/club-atletico-pirana-thumb.webp",
+        "width": 458,
+        "height": 640,
+        "bytes": 41248
+      },
+      "detail": {
+        "src": "assets/images/club-atletico-pirana-detail.webp",
+        "width": 1146,
+        "height": 1600,
+        "bytes": 165114
+      },
+      "sourcePath": "fotomontajes/Club Atlético Piraña.jpg"
+    },
+    "desgracias-2": {
+      "alt": "desgracias 2",
+      "width": 3300,
+      "height": 4609,
+      "thumb": {
+        "src": "assets/images/desgracias-2-thumb.webp",
+        "width": 458,
+        "height": 640,
+        "bytes": 37978
+      },
+      "detail": {
+        "src": "assets/images/desgracias-2-detail.webp",
+        "width": 1146,
+        "height": 1600,
+        "bytes": 190768
+      },
+      "sourcePath": "fotomontajes/desgracias 2.jpg"
+    },
+    "el-poeta-del-ascenso-2": {
+      "alt": "El poeta del ascenso 2",
+      "width": 2480,
+      "height": 3508,
+      "thumb": {
+        "src": "assets/images/el-poeta-del-ascenso-2-thumb.webp",
+        "width": 452,
+        "height": 640,
+        "bytes": 40016
+      },
+      "detail": {
+        "src": "assets/images/el-poeta-del-ascenso-2-detail.webp",
+        "width": 1131,
+        "height": 1600,
+        "bytes": 179520
+      },
+      "sourcePath": "fotomontajes/El poeta del ascenso 2.jpg"
+    },
+    "evidencia": {
+      "alt": "Evidencia",
+      "width": 3300,
+      "height": 4609,
+      "thumb": {
+        "src": "assets/images/evidencia-thumb.webp",
+        "width": 458,
+        "height": 640,
+        "bytes": 51420
+      },
+      "detail": {
+        "src": "assets/images/evidencia-detail.webp",
+        "width": 1146,
+        "height": 1600,
+        "bytes": 250812
+      },
+      "sourcePath": "fotomontajes/Evidencia.jpg"
+    },
+    "fantastico-1-sin-edicion": {
+      "alt": "Fantástico 1 sin edición",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-1-sin-edicion-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 50920
+      },
+      "detail": {
+        "src": "assets/images/fantastico-1-sin-edicion-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 185810
+      },
+      "sourcePath": "fotomontajes/Fantástico 1 sin edición.jpg"
+    },
+    "fantastico-1": {
+      "alt": "Fantástico 1",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-1-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 50250
+      },
+      "detail": {
+        "src": "assets/images/fantastico-1-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 190102
+      },
+      "sourcePath": "fotomontajes/Fantástico 1.jpg"
+    },
+    "fantastico-2-sin-edicion": {
+      "alt": "Fantástico 2 sin edición",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-2-sin-edicion-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 64820
+      },
+      "detail": {
+        "src": "assets/images/fantastico-2-sin-edicion-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 215910
+      },
+      "sourcePath": "fotomontajes/Fantástico 2 sin edición.jpg"
+    },
+    "fantastico-2": {
+      "alt": "Fantástico 2",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 40574
+      },
+      "detail": {
+        "src": "assets/images/fantastico-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 140542
+      },
+      "sourcePath": "fotomontajes/Fantástico 2.jpg"
+    },
+    "fantastico-3-sin-edicion": {
+      "alt": "Fantástico 3 sin edición",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-3-sin-edicion-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 55810
+      },
+      "detail": {
+        "src": "assets/images/fantastico-3-sin-edicion-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 289096
+      },
+      "sourcePath": "fotomontajes/Fantástico 3 sin edición.jpg"
+    },
+    "fantastico-3": {
+      "alt": "Fantástico 3",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/fantastico-3-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 42310
+      },
+      "detail": {
+        "src": "assets/images/fantastico-3-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 157450
+      },
+      "sourcePath": "fotomontajes/Fantástico 3.jpg"
+    },
+    "mariposas-y-girasoles": {
+      "alt": "Mariposas y girasoles",
+      "width": 567,
+      "height": 567,
+      "thumb": {
+        "src": "assets/images/mariposas-y-girasoles-thumb.webp",
+        "width": 567,
+        "height": 567,
+        "bytes": 71774
+      },
+      "detail": {
+        "src": "assets/images/mariposas-y-girasoles-detail.webp",
+        "width": 567,
+        "height": 567,
+        "bytes": 84676
+      },
+      "sourcePath": "fotomontajes/Mariposas y girasoles.jpg"
+    },
+    "blues-express": {
+      "alt": "Blues Express",
+      "width": 4167,
+      "height": 4167,
+      "thumb": {
+        "src": "assets/images/blues-express-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 20732
+      },
+      "detail": {
+        "src": "assets/images/blues-express-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 56544
+      },
+      "sourcePath": "Logos/Blues Express.png"
+    },
+    "club-nigeria": {
+      "alt": "Club Nigeria",
+      "width": 843,
+      "height": 596,
+      "thumb": {
+        "src": "assets/images/club-nigeria-thumb.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 23442
+      },
+      "detail": {
+        "src": "assets/images/club-nigeria-detail.webp",
+        "width": 843,
+        "height": 596,
+        "bytes": 36278
+      },
+      "sourcePath": "Logos/Club Nigeria.jpg"
+    },
+    "el-proceso-rock-recitado": {
+      "alt": "El Proceso Rock Recitado",
+      "width": 530,
+      "height": 530,
+      "thumb": {
+        "src": "assets/images/el-proceso-rock-recitado-thumb.webp",
+        "width": 530,
+        "height": 530,
+        "bytes": 46664
+      },
+      "detail": {
+        "src": "assets/images/el-proceso-rock-recitado-detail.webp",
+        "width": 530,
+        "height": 530,
+        "bytes": 51662
+      },
+      "sourcePath": "Logos/El Proceso Rock Recitado.png"
+    },
+    "gonzalo-varela": {
+      "alt": "Gonzalo Varela",
+      "width": 1080,
+      "height": 1080,
+      "thumb": {
+        "src": "assets/images/gonzalo-varela-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 5088
+      },
+      "detail": {
+        "src": "assets/images/gonzalo-varela-detail.webp",
+        "width": 1080,
+        "height": 1080,
+        "bytes": 10240
+      },
+      "sourcePath": "Logos/Gonzalo Varela.jpg"
+    },
+    "h-p-seguridad-privada": {
+      "alt": "H&P Seguridad Privada",
+      "width": 6735,
+      "height": 5624,
+      "thumb": {
+        "src": "assets/images/h-p-seguridad-privada-thumb.webp",
+        "width": 640,
+        "height": 534,
+        "bytes": 12238
+      },
+      "detail": {
+        "src": "assets/images/h-p-seguridad-privada-detail.webp",
+        "width": 1600,
+        "height": 1336,
+        "bytes": 33860
+      },
+      "sourcePath": "Logos/H&P Seguridad Privada.png"
+    },
+    "pasajero-infinito": {
+      "alt": "Pasajero Infinito",
+      "width": 837,
+      "height": 831,
+      "thumb": {
+        "src": "assets/images/pasajero-infinito-thumb.webp",
+        "width": 640,
+        "height": 635,
+        "bytes": 15584
+      },
+      "detail": {
+        "src": "assets/images/pasajero-infinito-detail.webp",
+        "width": 837,
+        "height": 831,
+        "bytes": 22302
+      },
+      "sourcePath": "Logos/Pasajero Infinito.jpg"
+    },
+    "blues-express-gato-negro": {
+      "alt": "Blues Express - Gato Negro",
+      "width": 2362,
+      "height": 2362,
+      "thumb": {
+        "src": "assets/images/blues-express-gato-negro-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 51592
+      },
+      "detail": {
+        "src": "assets/images/blues-express-gato-negro-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 240078
+      },
+      "sourcePath": "Portadas álbumes/Blues Express - Gato Negro.jpg"
+    },
+    "blues-express-stagger-lee": {
+      "alt": "Blues Express - Stagger Lee",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/blues-express-stagger-lee-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 31928
+      },
+      "detail": {
+        "src": "assets/images/blues-express-stagger-lee-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 139830
+      },
+      "sourcePath": "Portadas álbumes/Blues Express - Stagger Lee.jpg"
+    },
+    "blues-express-statesboro-blues-alternativa": {
+      "alt": "Blues Express - Statesboro Blues Alternativa",
+      "width": 2362,
+      "height": 2362,
+      "thumb": {
+        "src": "assets/images/blues-express-statesboro-blues-alternativa-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 13644
+      },
+      "detail": {
+        "src": "assets/images/blues-express-statesboro-blues-alternativa-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 35272
+      },
+      "sourcePath": "Portadas álbumes/Blues Express - Statesboro Blues Alternativa.jpg"
+    },
+    "blues-express-statesboro-blues": {
+      "alt": "Blues Express - Statesboro Blues",
+      "width": 2362,
+      "height": 2362,
+      "thumb": {
+        "src": "assets/images/blues-express-statesboro-blues-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 40102
+      },
+      "detail": {
+        "src": "assets/images/blues-express-statesboro-blues-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 164712
+      },
+      "sourcePath": "Portadas álbumes/Blues Express - Statesboro Blues.jpg"
+    },
+    "club-nigeria-partes-desiguales": {
+      "alt": "Club Nigeria - Partes Desiguales",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/club-nigeria-partes-desiguales-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 109948
+      },
+      "detail": {
+        "src": "assets/images/club-nigeria-partes-desiguales-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 456346
+      },
+      "sourcePath": "Portadas álbumes/Club Nigeria - Partes Desiguales.jpg"
+    },
+    "el-proceso-circulo-de-enfermos": {
+      "alt": "El Proceso - Círculo de Enfermos",
+      "width": 4161,
+      "height": 4161,
+      "thumb": {
+        "src": "assets/images/el-proceso-circulo-de-enfermos-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 106180
+      },
+      "detail": {
+        "src": "assets/images/el-proceso-circulo-de-enfermos-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 393570
+      },
+      "sourcePath": "Portadas álbumes/El Proceso - Círculo de Enfermos.png"
+    },
+    "la-juanja-un-corto-camino-a-casa": {
+      "alt": "La Juanja - Un Corto Camino a Casa",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/la-juanja-un-corto-camino-a-casa-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 53986
+      },
+      "detail": {
+        "src": "assets/images/la-juanja-un-corto-camino-a-casa-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 411054
+      },
+      "sourcePath": "Portadas álbumes/La Juanja - Un Corto Camino a Casa.jpg"
+    },
+    "pezones-cardozo-mi-genio-amor": {
+      "alt": "Pezones Cardozo - Mi Genio Amor",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/pezones-cardozo-mi-genio-amor-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 100160
+      },
+      "detail": {
+        "src": "assets/images/pezones-cardozo-mi-genio-amor-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 504152
+      },
+      "sourcePath": "Portadas álbumes/Pezones Cardozo - Mi Genio Amor.png"
+    },
+    "dino-crisis": {
+      "alt": "Dino Crisis",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/dino-crisis-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 45932
+      },
+      "detail": {
+        "src": "assets/images/dino-crisis-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 187784
+      },
+      "sourcePath": "Portadas Playstation/Dino Crisis.jpg"
+    },
+    "evangelion": {
+      "alt": "Evangelion",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/evangelion-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 43856
+      },
+      "detail": {
+        "src": "assets/images/evangelion-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 161578
+      },
+      "sourcePath": "Portadas Playstation/Evangelion.jpg"
+    },
+    "mortal-kombat": {
+      "alt": "Mortal Kombat",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/mortal-kombat-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 32254
+      },
+      "detail": {
+        "src": "assets/images/mortal-kombat-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 116966
+      },
+      "sourcePath": "Portadas Playstation/Mortal Kombat.jpg"
+    },
+    "nightmare-creatures": {
+      "alt": "Nightmare Creatures",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/nightmare-creatures-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 64488
+      },
+      "detail": {
+        "src": "assets/images/nightmare-creatures-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 278438
+      },
+      "sourcePath": "Portadas Playstation/Nightmare Creatures.jpg"
+    },
+    "resident-evil-3": {
+      "alt": "Resident Evil 3",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/resident-evil-3-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 32084
+      },
+      "detail": {
+        "src": "assets/images/resident-evil-3-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 117268
+      },
+      "sourcePath": "Portadas Playstation/Resident Evil 3.jpg"
+    },
+    "silent-hill": {
+      "alt": "Silent Hill",
+      "width": 1240,
+      "height": 1636,
+      "thumb": {
+        "src": "assets/images/silent-hill-thumb.webp",
+        "width": 485,
+        "height": 640,
+        "bytes": 42522
+      },
+      "detail": {
+        "src": "assets/images/silent-hill-detail.webp",
+        "width": 1213,
+        "height": 1600,
+        "bytes": 213056
+      },
+      "sourcePath": "Portadas Playstation/Silent Hill.jpg"
+    },
+    "poster-diego-1": {
+      "alt": "Poster Diego 1",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/poster-diego-1-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 36920
+      },
+      "detail": {
+        "src": "assets/images/poster-diego-1-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 114310
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Poster Diego 1.jpg"
+    },
+    "poster-diego-2": {
+      "alt": "Poster Diego 2",
+      "width": 1080,
+      "height": 1350,
+      "thumb": {
+        "src": "assets/images/poster-diego-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 53566
+      },
+      "detail": {
+        "src": "assets/images/poster-diego-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 176816
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Poster Diego 2.jpg"
+    },
+    "11-episodios-sinfonicos": {
+      "alt": "11 episodios sinfónicos",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/11-episodios-sinfonicos-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 61248
+      },
+      "detail": {
+        "src": "assets/images/11-episodios-sinfonicos-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 168438
+      },
+      "sourcePath": "In Reid Miles style/11 episodios sinfónicos.jpg"
+    },
+    "el-amor-despues-del-amor": {
+      "alt": "El amor después del amor",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/el-amor-despues-del-amor-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 63960
+      },
+      "detail": {
+        "src": "assets/images/el-amor-despues-del-amor-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 150346
+      },
+      "sourcePath": "In Reid Miles style/El amor después del amor.jpg"
+    },
+    "fotos-de-tokio": {
+      "alt": "Fotos de Tokio",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/fotos-de-tokio-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 72640
+      },
+      "detail": {
+        "src": "assets/images/fotos-de-tokio-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 174480
+      },
+      "sourcePath": "In Reid Miles style/Fotos de Tokio.jpg"
+    },
+    "influencia": {
+      "alt": "Influencia",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/influencia-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 71620
+      },
+      "detail": {
+        "src": "assets/images/influencia-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 169550
+      },
+      "sourcePath": "In Reid Miles style/Influencia.jpg"
+    },
+    "parte-de-la-religion-2": {
+      "alt": "Parte de la religion 2",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/parte-de-la-religion-2-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 46104
+      },
+      "detail": {
+        "src": "assets/images/parte-de-la-religion-2-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 98098
+      },
+      "sourcePath": "In Reid Miles style/Parte de la religion 2.jpg"
+    },
+    "silver-sorgo": {
+      "alt": "Silver sorgo",
+      "width": 1000,
+      "height": 1000,
+      "thumb": {
+        "src": "assets/images/silver-sorgo-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 67460
+      },
+      "detail": {
+        "src": "assets/images/silver-sorgo-detail.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 178876
+      },
+      "sourcePath": "In Reid Miles style/Silver sorgo.jpg"
+    },
+    "visual-yt-blues-express": {
+      "alt": "Visual YT Blues Express",
+      "width": 1920,
+      "height": 1080,
+      "thumb": {
+        "src": "assets/images/visual-yt-blues-express-thumb.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 25512
+      },
+      "detail": {
+        "src": "assets/images/visual-yt-blues-express-detail.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 142844
+      },
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Visual YT Blues Express.jpg"
+    },
+    "manual-historia-p1": {
+      "alt": "Manual de historia de la minería · página 1",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-historia-p1-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 30282
+      },
+      "detail": {
+        "src": "assets/images/manual-historia-p1-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 123840
+      }
+    },
+    "manual-historia-p4": {
+      "alt": "Manual de historia de la minería · página 4",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-historia-p4-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 10138
+      },
+      "detail": {
+        "src": "assets/images/manual-historia-p4-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 32886
+      }
+    },
+    "manual-historia-p8": {
+      "alt": "Manual de historia de la minería · página 8",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-historia-p8-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 30994
+      },
+      "detail": {
+        "src": "assets/images/manual-historia-p8-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 117262
+      }
+    },
+    "manual-historia-p16": {
+      "alt": "Manual de historia de la minería · página 16",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-historia-p16-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 4712
+      },
+      "detail": {
+        "src": "assets/images/manual-historia-p16-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 16898
+      }
+    },
+    "manual-exploradores-p1": {
+      "alt": "Manual Minería para jóvenes exploradores · página 1",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-exploradores-p1-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 29842
+      },
+      "detail": {
+        "src": "assets/images/manual-exploradores-p1-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 135986
+      }
+    },
+    "manual-exploradores-p4": {
+      "alt": "Manual Minería para jóvenes exploradores · página 4",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-exploradores-p4-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 12408
+      },
+      "detail": {
+        "src": "assets/images/manual-exploradores-p4-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 40334
+      }
+    },
+    "manual-exploradores-p8": {
+      "alt": "Manual Minería para jóvenes exploradores · página 8",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-exploradores-p8-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 45364
+      },
+      "detail": {
+        "src": "assets/images/manual-exploradores-p8-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 183122
+      }
+    },
+    "manual-exploradores-p17": {
+      "alt": "Manual Minería para jóvenes exploradores · página 17",
+      "width": 1132,
+      "height": 1600,
+      "thumb": {
+        "src": "assets/images/manual-exploradores-p17-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 4712
+      },
+      "detail": {
+        "src": "assets/images/manual-exploradores-p17-detail.webp",
+        "width": 1132,
+        "height": 1600,
+        "bytes": 16898
+      }
+    },
+    "pasajero-infinito-resumen-show": {
+      "alt": "Fotograma del resumen de show de Pasajero Infinito",
+      "width": 540,
+      "height": 960,
+      "origin": "video-still",
+      "thumb": {
+        "src": "assets/images/pasajero-infinito-resumen-show-thumb.webp",
+        "width": 360,
+        "height": 640,
+        "bytes": 18542
+      },
+      "detail": {
+        "src": "assets/images/pasajero-infinito-resumen-show-detail.webp",
+        "width": 540,
+        "height": 960,
+        "bytes": 37690
+      }
+    },
+    "adm-casco": {
+      "alt": "Casco minero · Aprendamos de Minería",
+      "width": 336,
+      "height": 336,
+      "origin": "supplied-cover",
+      "thumb": {
+        "src": "assets/images/adm-casco-thumb.webp",
+        "width": 336,
+        "height": 336,
+        "bytes": 3798
+      },
+      "detail": {
+        "src": "assets/images/adm-casco-detail.webp",
+        "width": 336,
+        "height": 336,
+        "bytes": 4754
+      }
+    },
+    "pasajero-no-te-busco-portada": {
+      "alt": "No te busco en ningún lugar normal · Pasajero Infinito",
+      "width": 1920,
+      "height": 1080,
+      "origin": "supplied-cover",
+      "thumb": {
+        "src": "assets/images/pasajero-no-te-busco-portada-thumb.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 4972
+      },
+      "detail": {
+        "src": "assets/images/pasajero-no-te-busco-portada-detail.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 17140
+      }
+    },
+    "pasajero-infinito-donde-no-muera": {
+      "alt": "Pasajero Infinito - Donde No Muera",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/pasajero-infinito-donde-no-muera-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 50848
+      },
+      "detail": {
+        "src": "assets/images/pasajero-infinito-donde-no-muera-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 181270
+      },
+      "sourcePath": "Portadas álbumes/Pasajero Infinito - Donde No Muera.jpg"
+    },
+    "pasajero-infinito-no-te-busco-en-ningun-lugar-normal": {
+      "alt": "Pasajero Infinito - No Te Busco En Ningún Lugar Normal",
+      "width": 3000,
+      "height": 3000,
+      "thumb": {
+        "src": "assets/images/pasajero-infinito-no-te-busco-en-ningun-lugar-normal-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 13606
+      },
+      "detail": {
+        "src": "assets/images/pasajero-infinito-no-te-busco-en-ningun-lugar-normal-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 67234
+      },
+      "sourcePath": "Portadas álbumes/Pasajero Infinito - No Te Busco En Ningún Lugar Normal.png"
+    }
+  },
+  "documents": [
+    {
+      "title": "Manual de historia de la minería",
+      "src": "assets/documents/manual-historia.pdf",
+      "pages": 16,
+      "bytes": 14077994,
+      "originalBytes": 14135275,
+      "previewImages": [
+        "manual-historia-p1",
+        "manual-historia-p4",
+        "manual-historia-p8",
+        "manual-historia-p16"
+      ]
+    },
+    {
+      "title": "Manual Minería para jóvenes exploradores",
+      "src": "assets/documents/manual-exploradores.pdf",
+      "pages": 17,
+      "bytes": 27429655,
+      "originalBytes": 27449094,
+      "previewImages": [
+        "manual-exploradores-p1",
+        "manual-exploradores-p4",
+        "manual-exploradores-p8",
+        "manual-exploradores-p17"
+      ]
+    }
+  ]
+}

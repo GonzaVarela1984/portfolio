@@ -1,0 +1,29 @@
+# Publicar solo el sitio y las fuentes necesarias para regenerarlo.
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/index.html
+!/styles.css
+!/app.js
+!/assets/
+!/proyectos/
+!/data/
+/data/*
+!/data/projects.json
+!/data/assets.json
+!/scripts/
+/scripts/*
+!/scripts/build.mjs
+
+# Nunca versionar credenciales, cachés ni archivos de trabajo.
+**/.env
+**/.env.*
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/*.tmp
+**/*.log
+**/*.zip
+**/.DS_Store
+**/Thumbs.db

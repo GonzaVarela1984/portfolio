@@ -1,0 +1,1501 @@
+{
+  "site": {
+    "name": "Gonzalo Varela",
+    "role": "Diseñador multimedial",
+    "intro": "Diseño, imagen y movimiento.\nUna mirada multimedial.",
+    "about": "Soy diseñador multimedial. Desarrollo piezas gráficas, contenidos para redes sociales y producciones audiovisuales. Adapto el diseño a distintas identidades, plataformas y públicos, sin perder creatividad y potencia comunicacional.",
+    "trajectory": "Me desempeñé como diseñador multimedial creando contenidos de los más diversos para la Secretaría de Minería entre 2016 y 2025. En la actualidad dirijo el proyecto educativo Aprendamos de Minería (2025).",
+    "trajectoryLink": {
+      "text": "Aprendamos de Minería",
+      "url": "https://aprendamosdemineria.com.ar/"
+    },
+    "education": "Licenciatura en Comunicación en la UNDAV, en curso. Formación terciaria completa como Técnico Profesional en Música y Agente de Propaganda Médica.",
+    "skills": [
+      "Diseño gráfico y multimedial",
+      "Contenidos para redes sociales",
+      "Producción de piezas audiovisuales",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Adobe InDesign",
+      "Adobe Premiere",
+      "Cubase"
+    ],
+    "photo": "assets/images/gonzalo-varela-retrato.webp",
+    "cv": "assets/documents/gonzalo-varela-cv.pdf",
+    "email": "gonzalovarela01@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/gonzalovarela1984/",
+    "phone": "+54 11 6796-4029",
+    "photoWidth": 800,
+    "photoHeight": 852
+  },
+  "categories": [
+    {
+      "id": "inicio",
+      "label": "Inicio"
+    },
+    {
+      "id": "portadas-albumes",
+      "label": "Portadas álbumes",
+      "sourceFolder": "Portadas álbumes"
+    },
+    {
+      "id": "fotomontajes",
+      "label": "Fotomontaje",
+      "sourceFolder": "fotomontajes"
+    },
+    {
+      "id": "logos",
+      "label": "Logos",
+      "sourceFolder": "Logos"
+    },
+    {
+      "id": "portadas-playstation",
+      "label": "Portadas Playstation",
+      "sourceFolder": "Portadas Playstation"
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros",
+      "label": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros"
+    },
+    {
+      "id": "edicion-de-video",
+      "label": "Edición de video",
+      "sourceFolder": "Edición de video"
+    },
+    {
+      "id": "diseno-editorial",
+      "label": "Diseño editorial",
+      "sourceFolder": "Diseño editorial"
+    },
+    {
+      "id": "brutalismo",
+      "label": "Brutalismo",
+      "sourceFolder": "Brutalismo"
+    },
+    {
+      "id": "cine-de-terror-afiches",
+      "label": "Cine de Terror (afiches)",
+      "sourceFolder": "Cine de Terror (afiches)"
+    },
+    {
+      "id": "in-reid-miles-style",
+      "label": "In Reid Miles style",
+      "sourceFolder": "In Reid Miles style"
+    }
+  ],
+  "projects": [
+    {
+      "id": "portadas-albumes--blues-express-gato-negro",
+      "title": "Blues Express - Gato Negro",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Blues Express - Gato Negro.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express-gato-negro",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--blues-express-stagger-lee",
+      "title": "Blues Express - Stagger Lee",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Blues Express - Stagger Lee.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express-stagger-lee",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--blues-express-statesboro-blues-alternativa",
+      "title": "Blues Express - Statesboro Blues Alternativa",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Blues Express - Statesboro Blues Alternativa.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express-statesboro-blues-alternativa",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--blues-express-statesboro-blues",
+      "title": "Blues Express - Statesboro Blues",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Blues Express - Statesboro Blues.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express-statesboro-blues",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--club-nigeria-partes-desiguales",
+      "title": "Club Nigeria - Partes Desiguales",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Club Nigeria - Partes Desiguales.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "club-nigeria-partes-desiguales",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--el-proceso-circulo-de-enfermos",
+      "title": "El Proceso - Círculo de Enfermos",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/El Proceso - Círculo de Enfermos.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "el-proceso-circulo-de-enfermos",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--la-juanja-un-corto-camino-a-casa",
+      "title": "La Juanja - Un Corto Camino a Casa",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/La Juanja - Un Corto Camino a Casa.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "la-juanja-un-corto-camino-a-casa",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--pasajero-infinito-donde-no-muera",
+      "title": "Pasajero Infinito - Donde No Muera",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Pasajero Infinito - Donde No Muera.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pasajero-infinito-donde-no-muera",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--pasajero-infinito-no-te-busco-en-ningun-lugar-normal",
+      "title": "Pasajero Infinito - No Te Busco En Ningún Lugar Normal",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Pasajero Infinito - No Te Busco En Ningún Lugar Normal.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pasajero-infinito-no-te-busco-en-ningun-lugar-normal",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--pezones-cardozo-mi-genio-amor",
+      "title": "Pezones Cardozo - Mi Genio Amor",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Pezones Cardozo - Mi Genio Amor.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pezones-cardozo-mi-genio-amor",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--amores-al-viento-2",
+      "title": "Amores al viento 2",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Amores al viento 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "amores-al-viento-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--club-atletico-pirana",
+      "title": "Club Atlético Piraña",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Club Atlético Piraña.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "club-atletico-pirana",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--desgracias-2",
+      "title": "desgracias 2",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/desgracias 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "desgracias-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--el-poeta-del-ascenso-2",
+      "title": "El poeta del ascenso 2",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/El poeta del ascenso 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "el-poeta-del-ascenso-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--evidencia",
+      "title": "Evidencia",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Evidencia.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "evidencia",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--fantastico-1",
+      "title": "Fantástico 1",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Fantástico 1.jpg",
+        "fotomontajes/Fantástico 1 sin edición.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "fantastico-1",
+      "images": [],
+      "comparisons": [
+        {
+          "title": "Fantástico 1",
+          "before": "fantastico-1-sin-edicion",
+          "after": "fantastico-1"
+        }
+      ],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--fantastico-2",
+      "title": "Fantástico 2",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Fantástico 2.jpg",
+        "fotomontajes/Fantástico 2 sin edición.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "fantastico-2",
+      "images": [],
+      "comparisons": [
+        {
+          "title": "Fantástico 2",
+          "before": "fantastico-2-sin-edicion",
+          "after": "fantastico-2"
+        }
+      ],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--fantastico-3",
+      "title": "Fantástico 3",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Fantástico 3.jpg",
+        "fotomontajes/Fantástico 3 sin edición.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "fantastico-3",
+      "images": [],
+      "comparisons": [
+        {
+          "title": "Fantástico 3",
+          "before": "fantastico-3-sin-edicion",
+          "after": "fantastico-3"
+        }
+      ],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "fotomontajes--mariposas-y-girasoles",
+      "title": "Mariposas y girasoles",
+      "categories": [
+        "fotomontajes"
+      ],
+      "sourceFolder": "fotomontajes",
+      "sourceFiles": [
+        "fotomontajes/Mariposas y girasoles.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "mariposas-y-girasoles",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "logos--blues-express",
+      "title": "Blues Express",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Blues Express.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": [],
+      "coverStyle": "light"
+    },
+    {
+      "id": "logos--club-nigeria",
+      "title": "Club Nigeria",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Club Nigeria.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "club-nigeria",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": [],
+      "coverStyle": "light"
+    },
+    {
+      "id": "logos--el-proceso-rock-recitado",
+      "title": "El Proceso Rock Recitado",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/El Proceso Rock Recitado.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "el-proceso-rock-recitado",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": [],
+      "coverStyle": "light"
+    },
+    {
+      "id": "logos--gonzalo-varela",
+      "title": "Gonzalo Varela",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Gonzalo Varela.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "gonzalo-varela",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "logos--h-p-seguridad-privada",
+      "title": "H&P Seguridad Privada",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/H&P Seguridad Privada.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "h-p-seguridad-privada",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": [],
+      "coverStyle": "light"
+    },
+    {
+      "id": "logos--pasajero-infinito",
+      "title": "Pasajero Infinito",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Pasajero Infinito.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pasajero-infinito",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": [],
+      "coverStyle": "light"
+    },
+    {
+      "id": "portadas-playstation--dino-crisis",
+      "title": "Dino Crisis",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Dino Crisis.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "dino-crisis",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-playstation--evangelion",
+      "title": "Evangelion",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Evangelion.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "evangelion",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-playstation--mortal-kombat",
+      "title": "Mortal Kombat",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Mortal Kombat.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "mortal-kombat",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-playstation--nightmare-creatures",
+      "title": "Nightmare Creatures",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Nightmare Creatures.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "nightmare-creatures",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-playstation--resident-evil-3",
+      "title": "Resident Evil 3",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Resident Evil 3.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "resident-evil-3",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-playstation--silent-hill",
+      "title": "Silent Hill",
+      "categories": [
+        "portadas-playstation"
+      ],
+      "sourceFolder": "Portadas Playstation",
+      "sourceFiles": [
+        "Portadas Playstation/Silent Hill.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "silent-hill",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--carnal-10-8-2014-insta-2",
+      "title": "Carnal 10-8-2014 Insta 2",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Carnal 10-8-2014 Insta 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "carnal-10-8-2014-insta-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--etiqueta-de-vino",
+      "title": "Etiqueta de vino",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Etiqueta de vino.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "etiqueta-de-vino",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--etiqueta-whisky",
+      "title": "Etiqueta whisky",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Etiqueta whisky.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "etiqueta-whisky",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--festival-solidario-feed-ig",
+      "title": "Festival solidario - feed IG",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Festival solidario - feed IG.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "festival-solidario-feed-ig",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--flyer-colombo",
+      "title": "flyer colombo",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/flyer colombo.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "flyer-colombo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--flyer-evento-literario",
+      "title": "Flyer evento literario",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Flyer evento literario.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "flyer-evento-literario",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--luciller-1-3-25-4",
+      "title": "luciller 1-3-25 4",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/luciller 1-3-25 4.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "luciller-1-3-25-4",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--poster-diego-1",
+      "title": "Poster Diego 1",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Poster Diego 1.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "poster-diego-1",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--poster-diego-2",
+      "title": "Poster Diego 2",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Poster Diego 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "poster-diego-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--rincon-2-9-23-2",
+      "title": "Rincon 2-9-23 2",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Rincon 2-9-23 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "rincon-2-9-23-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--rincon-8-12-23-feed",
+      "title": "Rincon 8-12-23 feed",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Rincon 8-12-23 feed.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "rincon-8-12-23-feed",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--rodney-24-6-22",
+      "title": "Rodney 24-6-22",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Rodney 24-6-22.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "rodney-24-6-22",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--rodney-5-5-22-3",
+      "title": "Rodney 5-5-22 3",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Rodney 5-5-22 3.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "rodney-5-5-22-3",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--show-360-4",
+      "title": "Show 360 4",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Show 360 4.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "show-360-4",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--vertebral-insta-26-10-2",
+      "title": "Vertebral insta 26-10 2",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Vertebral insta 26-10 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "vertebral-insta-26-10-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--visual-yt-blues-express",
+      "title": "Visual YT Blues Express",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Visual YT Blues Express.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "visual-yt-blues-express",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "edicion-de-video--aprendamos-de-mineria-mineria-en-argentina",
+      "title": "Aprendamos de Minería - Minería en Argentina",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Aprendamos de Minería - Minería en Argentina.mp4"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "adm-casco",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Aprendamos de Minería - Minería en Argentina",
+          "youtubeUrl": "https://www.youtube.com/watch?v=4U1IkK3vXHE",
+          "poster": "adm-casco",
+          "orientation": "landscape"
+        }
+      ],
+      "documents": [],
+      "externalLink": {
+        "text": "Aprendamos de Minería",
+        "url": "https://aprendamosdemineria.com.ar/"
+      }
+    },
+    {
+      "id": "edicion-de-video--blues-express-stagger-lee-promo-reel",
+      "title": "Blues Express - Stagger Lee Promo Reel",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Blues Express - Stagger Lee Promo Reel.mp4"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "blues-express-stagger-lee",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Blues Express - Stagger Lee Promo Reel",
+          "youtubeUrl": null,
+          "poster": "blues-express-stagger-lee",
+          "orientation": "portrait"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "id": "edicion-de-video--club-nigeria-por-donde-nacer",
+      "title": "Club Nigeria - Por donde nacer",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Club Nigeria - Por donde nacer.mp4"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "club-nigeria-partes-desiguales",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Club Nigeria - Por donde nacer",
+          "youtubeUrl": "https://www.youtube.com/watch?v=bHtedTPR-Bg",
+          "poster": "club-nigeria-partes-desiguales",
+          "orientation": "landscape"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "id": "edicion-de-video--pasajero-infinito-no-te-busco-en-ningun-lugar-normal",
+      "title": "Pasajero Infinito - No te busco en ningún lugar normal",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Pasajero Infinito - No te busco en ningún lugar normal.mp4"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pasajero-no-te-busco-portada",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Pasajero Infinito - No te busco en ningún lugar normal",
+          "youtubeUrl": "https://www.youtube.com/watch?v=TnCqgLkfvj0",
+          "poster": "pasajero-no-te-busco-portada",
+          "orientation": "landscape",
+          "posterOverlay": "bottom"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "id": "edicion-de-video--pasajero-infinito-resumen-de-show-reel",
+      "title": "Pasajero Infinito - Resumen de show (reel)",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Pasajero Infinito - Resumen de show (reel).mp4"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pasajero-infinito-resumen-show",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Pasajero Infinito - Resumen de show (reel)",
+          "youtubeUrl": null,
+          "instagramUrl": "https://www.instagram.com/p/Dec4yBhtUFo/",
+          "poster": "pasajero-infinito-resumen-show",
+          "orientation": "portrait"
+        }
+      ],
+      "documents": []
+    },
+    {
+      "id": "diseno-editorial--manual-de-historia-de-la-mineria",
+      "title": "Manual de historia de la minería",
+      "categories": [
+        "diseno-editorial"
+      ],
+      "sourceFolder": "Diseño editorial",
+      "sourceFiles": [
+        "Diseño editorial/Manual de historia de la minería.pdf"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "manual-historia-p1",
+      "images": [
+        "manual-historia-p4",
+        "manual-historia-p8",
+        "manual-historia-p16"
+      ],
+      "comparisons": [],
+      "videos": [],
+      "documents": [
+        "manual-historia"
+      ],
+      "externalLink": {
+        "text": "Aprendamos de Minería",
+        "url": "https://aprendamosdemineria.com.ar/"
+      }
+    },
+    {
+      "id": "diseno-editorial--manual-mineria-para-jovenes-exploradores",
+      "title": "Manual Minería para jóvenes exploradores",
+      "categories": [
+        "diseno-editorial"
+      ],
+      "sourceFolder": "Diseño editorial",
+      "sourceFiles": [
+        "Diseño editorial/Manual Minería para jóvenes exploradores.pdf"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "manual-exploradores-p1",
+      "images": [
+        "manual-exploradores-p4",
+        "manual-exploradores-p8",
+        "manual-exploradores-p17"
+      ],
+      "comparisons": [],
+      "videos": [],
+      "documents": [
+        "manual-exploradores"
+      ],
+      "externalLink": {
+        "text": "Aprendamos de Minería",
+        "url": "https://aprendamosdemineria.com.ar/"
+      }
+    },
+    {
+      "id": "brutalismo--brutalismo-luzbelito",
+      "title": "Brutalismo Luzbelito",
+      "categories": [
+        "brutalismo"
+      ],
+      "sourceFolder": "Brutalismo",
+      "sourceFiles": [
+        "Brutalismo/Brutalismo Luzbelito.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "brutalismo-luzbelito",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "brutalismo--brutalismo-oktubre",
+      "title": "Brutalismo Oktubre",
+      "categories": [
+        "brutalismo"
+      ],
+      "sourceFolder": "Brutalismo",
+      "sourceFiles": [
+        "Brutalismo/Brutalismo Oktubre.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "brutalismo-oktubre",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--candyman-1",
+      "title": "Candyman 1",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/Candyman 1.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "candyman-1",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--candyman-2",
+      "title": "Candyman 2",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/Candyman 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "candyman-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--halloween-2",
+      "title": "Halloween 2",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/Halloween 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "halloween-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--hellraiser",
+      "title": "Hellraiser",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/Hellraiser.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "hellraiser",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--it",
+      "title": "It",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/It.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "it",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--nightmare-on-elm-street",
+      "title": "Nightmare on Elm Street",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/Nightmare on Elm Street.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "nightmare-on-elm-street",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "cine-de-terror-afiches--the-texas",
+      "title": "The texas...",
+      "categories": [
+        "cine-de-terror-afiches"
+      ],
+      "sourceFolder": "Cine de Terror (afiches)",
+      "sourceFiles": [
+        "Cine de Terror (afiches)/The texas....jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "the-texas",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--11-episodios-sinfonicos",
+      "title": "11 episodios sinfónicos",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/11 episodios sinfónicos.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "11-episodios-sinfonicos",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--el-amor-despues-del-amor",
+      "title": "El amor después del amor",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/El amor después del amor.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "el-amor-despues-del-amor",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--fotos-de-tokio",
+      "title": "Fotos de Tokio",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/Fotos de Tokio.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "fotos-de-tokio",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--influencia",
+      "title": "Influencia",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/Influencia.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "influencia",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--parte-de-la-religion-2",
+      "title": "Parte de la religion 2",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/Parte de la religion 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "parte-de-la-religion-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "in-reid-miles-style--silver-sorgo",
+      "title": "Silver sorgo",
+      "categories": [
+        "in-reid-miles-style"
+      ],
+      "sourceFolder": "In Reid Miles style",
+      "sourceFiles": [
+        "In Reid Miles style/Silver sorgo.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "silver-sorgo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    }
+  ],
+  "featuredProjectIds": [
+    "fotomontajes--desgracias-2",
+    "fotomontajes--fantastico-1",
+    "portadas-albumes--club-nigeria-partes-desiguales",
+    "portadas-albumes--pasajero-infinito-donde-no-muera",
+    "brutalismo--brutalismo-luzbelito",
+    "portadas-playstation--evangelion",
+    "in-reid-miles-style--fotos-de-tokio",
+    "in-reid-miles-style--parte-de-la-religion-2",
+    "cine-de-terror-afiches--candyman-2",
+    "cine-de-terror-afiches--the-texas",
+    "diseno-grafico-flyers-posters-otros--vertebral-insta-26-10-2",
+    "diseno-grafico-flyers-posters-otros--poster-diego-1"
+  ]
+}
