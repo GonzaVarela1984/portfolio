@@ -28,7 +28,15 @@ const header = (base, home) => `<a class="skip-link" href="#contenido">Saltar al
 const footer = base => `<footer class="site-footer wrap"><a href="${base}index.html#inicio">Gonzalo Varela<span aria-hidden="true">.</span></a><p>Diseñador multimedial</p><a href="#top">Volver arriba</a></footer>`;
 const shell = ({base, title, description, content, home=false}) => `<!doctype html>
 <html lang="es-AR" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${base}styles.css"><script src="${base}app.js" defer></script></head><body>${header(base,home)}${content}${footer(base)}<dialog class="lightbox" aria-label="Imagen ampliada"><div class="lightbox-bar"><p class="lightbox-caption"></p><button class="lightbox-close" type="button" autofocus>Cerrar</button></div><img class="lightbox-image" alt=""></dialog></body></html>\n`;
-const card = (p, i) => `<article class="project-card" data-categories="${p.categories.join(' ')}" data-project-id="${p.id}" data-project-order="${projectRank.get(p.id)}" data-featured-order="${featuredRank.get(p.id)||0}"${featuredRank.has(p.id)?'':' hidden'}><a class="project-card-link" href="proyectos/${p.id}/index.html"><div class="project-cover ${esc(p.coverStyle||'')}">${image(p.cover,'',{thumb:true,eager:i<3,alt:p.title})}${p.videos.length?'<span class="media-badge">Video</span>':''}<span class="view-project">Ver proyecto</span></div><div class="card-info"><h3>${esc(p.title)}</h3><p>${esc(labels(p)[0])}</p></div></a></article>`;
+const card = (p, i) => {
+  const isVideo = p.categories.includes('edicion-de-video');
+  const videoURL = isVideo ? p.videos.map(v => v.youtubeUrl || v.instagramUrl).find(url => safeURL(url, ['https:'])) : null;
+  const destination = isVideo
+    ? videoURL ? `href="${esc(videoURL)}" target="_blank" rel="noopener noreferrer"` : `role="link" aria-disabled="true" aria-label="${esc(p.title)}: enlace de video pendiente"`
+    : `href="proyectos/${p.id}/index.html"`;
+  const badge = isVideo && !videoURL ? 'Enlace pendiente' : p.videos.length ? 'Video' : '';
+  return `<article class="project-card" data-categories="${p.categories.join(' ')}" data-project-id="${p.id}" data-project-order="${projectRank.get(p.id)}" data-featured-order="${featuredRank.get(p.id)||0}"${featuredRank.has(p.id)?'':' hidden'}><a class="project-card-link" ${destination}><div class="project-cover ${esc(p.coverStyle||'')}">${image(p.cover,'',{thumb:true,eager:i<3,alt:p.title})}${badge?`<span class="media-badge">${badge}</span>`:''}<span class="view-project">${isVideo?'Ver video':'Ver imagen'}</span></div><div class="card-info"><h3>${esc(p.title)}</h3><p>${esc(labels(p)[0])}</p></div></a></article>`;
+};
 const pending = text => `<span class="pending">${text}</span>`;
 const safeURL = (value, protocols) => {
   try {const u = new URL(value); return protocols.includes(u.protocol) ? value : null;} catch {return null;}

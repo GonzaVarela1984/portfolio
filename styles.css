@@ -19,3 +19,7 @@
 .video-start.overlay-bottom>img{opacity:1}.video-start.overlay-bottom .video-play{top:auto;bottom:12px;transform:translateX(-50%);padding:8px 16px;flex-direction:row;gap:8px}.video-start.overlay-bottom .play-icon{margin-bottom:0}
 @media(max-width:699px){.about-photo.has-photo{max-width:150px;justify-self:start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Carteles visibles en dispositivos sin cursor. */
+@media(hover:none){.view-project{opacity:1;transform:none}}
+.project-card-link[aria-disabled="true"]{cursor:default}
