@@ -28,7 +28,7 @@
     const closeCategories=(restoreFocus=false)=>{
       picker?.classList.remove('open');categoryToggle?.setAttribute('aria-expanded','false');
       if(options){options.inert=true;options.setAttribute('aria-hidden','true');}
-      if(restoreFocus)categoryToggle?.focus();
+      if(restoreFocus)categoryToggle?.focus({preventScroll:true});
     };
     const openCategories=(focusOption=false)=>{
       if(!picker||!options)return;
@@ -53,18 +53,21 @@
     const apply=(category,updateURL=false)=>{
       if(!filters.some(b=>b.dataset.filter===category))category='inicio';
       filters.forEach(b=>{const on=b.dataset.filter===category;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
-      if(selected)selected.textContent=filters.find(b=>b.dataset.filter===category).textContent.trim();
+      if(selected)selected.textContent=category==='inicio'?'Ver proyectos':filters.find(b=>b.dataset.filter===category).textContent.trim();
       const description=$('[data-category-description]');
       if(description){const text=category==='inicio'?'':(filters.find(b=>b.dataset.filter===category).dataset.description||'').trim();description.textContent=text;description.hidden=!text;}
       (category==='inicio'?featuredOrder:categoryOrder).forEach(card=>grid.appendChild(card));
       let count=0;
       cards.forEach(c=>{const show=category==='inicio'?Number(c.dataset.featuredOrder)>0:c.dataset.categories.split(' ').includes(category);c.hidden=!show;if(show)count++;});
-      $('.project-count').textContent=`${count} ${count===1?'proyecto':'proyectos'}`;
+      $('.project-count').textContent=category==='inicio'?'DESTACADOS':`${count} ${count===1?'proyecto':'proyectos'}`;
       $('.empty-state').hidden=count>0;
       store('portfolio-filter',category);
       if(updateURL){const url=new URL(location.href);if(category==='inicio')url.searchParams.delete('categoria');else url.searchParams.set('categoria',category);url.hash='proyectos';try{history.pushState({category},'',url);}catch{/* Los filtros también funcionan si el navegador restringe history en file://. */}}
     };
-    filters.forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.filter,true);closeCategories(true);}));
+    filters.forEach(b=>b.addEventListener('click',()=>{
+      apply(b.dataset.filter,true);closeCategories(true);
+      $('#proyectos')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+    }));
     apply(new URLSearchParams(location.search).get('categoria')||'inicio');
     addEventListener('popstate',()=>{apply(new URLSearchParams(location.search).get('categoria')||'inicio');closeCategories();});
     if('IntersectionObserver' in window){
