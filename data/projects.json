@@ -94,6 +94,12 @@
       "description": "Reid Miles fue un diseñador gráfico y fotógrafo estadounidense reconocido por sus icónicas portadas para la discográfica de jazz Blue Note.\r\n\r\nMis gustos y estudios en el ámbito musical me llevaron primero a la música jazz, y luego a su estética. Es allí donde reparo en el trabajo de este artista visual que acompañó una época dorada del género con su impronta inconfundible. Me tomé el atrevimiento de trasladar algo de sus formas al rock nacional. \r\n"
     },
     {
+      "id": "tapas-editorial-penguin",
+      "label": "Tapas Editorial Penguin",
+      "sourceFolder": "Tapas Editorial Penguin",
+      "description": ""
+    },
+    {
       "id": "libros-de-arquitectura",
       "label": "Libros de arquitectura",
       "sourceFolder": "Libros de Arquitectura",
@@ -1703,6 +1709,253 @@
       "year": null,
       "description": null,
       "cover": "silver-sorgo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--asi-se-manipula-a-un-consumidor",
+      "title": "Así se manipula a un consumidor",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Así se manipula a un consumidor.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "asi-se-manipula-a-un-consumidor",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--como-funciona-la-mente",
+      "title": "Cómo funciona la mente",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Cómo funciona la mente.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "como-funciona-la-mente",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--decisiones-instintivas",
+      "title": "Decisiones instintivas",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Decisiones instintivas.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "decisiones-instintivas",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--hacia-una-terapia-basada-en-procesos",
+      "title": "Hacia una terapia basada en procesos",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Hacia una terapia basada en procesos.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "hacia-una-terapia-basada-en-procesos",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--influencia",
+      "title": "Influencia",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Influencia.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "tapas-editorial-penguin--influencia",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--la-sorprendente-verdad",
+      "title": "La sorprendente verdad",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/La sorprendente verdad.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "la-sorprendente-verdad",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--los-enganos-de-la-mente",
+      "title": "Los engaños de la mente",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Los engaños de la mente.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "los-enganos-de-la-mente",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--pensar-rapido",
+      "title": "Pensar Rápido",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Pensar Rápido.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "pensar-rapido",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--por-que-mentimos",
+      "title": "Por qué mentimos",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Por qué mentimos.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "por-que-mentimos",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--psicologia-del-desarrollo-2",
+      "title": "Psicología del desarrollo 2",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Psicología del desarrollo 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "psicologia-del-desarrollo-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--psicologia-del-desarrollo",
+      "title": "Psicología del desarrollo",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Psicología del desarrollo.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "psicologia-del-desarrollo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--psicoterapias-en-argentina",
+      "title": "Psicoterapias en Argentina",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Psicoterapias en Argentina.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "psicoterapias-en-argentina",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "tapas-editorial-penguin--que-es-la-inteligencia",
+      "title": "Qué es la inteligencia",
+      "categories": [
+        "tapas-editorial-penguin"
+      ],
+      "sourceFolder": "Tapas Editorial Penguin",
+      "sourceFiles": [
+        "Tapas Editorial Penguin/Qué es la inteligencia.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "que-es-la-inteligencia",
       "images": [],
       "comparisons": [],
       "videos": [],

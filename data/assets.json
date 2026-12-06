@@ -1665,6 +1665,240 @@
         "height": 1000,
         "bytes": 261190
       }
+    },
+    "asi-se-manipula-a-un-consumidor": {
+      "alt": "Así se manipula a un consumidor",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Así se manipula a un consumidor.jpg",
+      "thumb": {
+        "src": "assets/images/asi-se-manipula-a-un-consumidor-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 7794
+      },
+      "detail": {
+        "src": "assets/images/asi-se-manipula-a-un-consumidor-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 13668
+      }
+    },
+    "como-funciona-la-mente": {
+      "alt": "Cómo funciona la mente",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Cómo funciona la mente.jpg",
+      "thumb": {
+        "src": "assets/images/como-funciona-la-mente-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 15892
+      },
+      "detail": {
+        "src": "assets/images/como-funciona-la-mente-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 27270
+      }
+    },
+    "decisiones-instintivas": {
+      "alt": "Decisiones instintivas",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Decisiones instintivas.jpg",
+      "thumb": {
+        "src": "assets/images/decisiones-instintivas-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 14342
+      },
+      "detail": {
+        "src": "assets/images/decisiones-instintivas-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 22662
+      }
+    },
+    "hacia-una-terapia-basada-en-procesos": {
+      "alt": "Hacia una terapia basada en procesos",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Hacia una terapia basada en procesos.jpg",
+      "thumb": {
+        "src": "assets/images/hacia-una-terapia-basada-en-procesos-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 8420
+      },
+      "detail": {
+        "src": "assets/images/hacia-una-terapia-basada-en-procesos-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 14368
+      }
+    },
+    "tapas-editorial-penguin--influencia": {
+      "alt": "Influencia",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Influencia.jpg",
+      "thumb": {
+        "src": "assets/images/tapas-editorial-penguin--influencia-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 31688
+      },
+      "detail": {
+        "src": "assets/images/tapas-editorial-penguin--influencia-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 52996
+      }
+    },
+    "la-sorprendente-verdad": {
+      "alt": "La sorprendente verdad",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/La sorprendente verdad.jpg",
+      "thumb": {
+        "src": "assets/images/la-sorprendente-verdad-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 8618
+      },
+      "detail": {
+        "src": "assets/images/la-sorprendente-verdad-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 15386
+      }
+    },
+    "los-enganos-de-la-mente": {
+      "alt": "Los engaños de la mente",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Los engaños de la mente.jpg",
+      "thumb": {
+        "src": "assets/images/los-enganos-de-la-mente-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 13714
+      },
+      "detail": {
+        "src": "assets/images/los-enganos-de-la-mente-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 24324
+      }
+    },
+    "pensar-rapido": {
+      "alt": "Pensar Rápido",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Pensar Rápido.jpg",
+      "thumb": {
+        "src": "assets/images/pensar-rapido-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 22354
+      },
+      "detail": {
+        "src": "assets/images/pensar-rapido-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 38880
+      }
+    },
+    "por-que-mentimos": {
+      "alt": "Por qué mentimos",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Por qué mentimos.jpg",
+      "thumb": {
+        "src": "assets/images/por-que-mentimos-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 9942
+      },
+      "detail": {
+        "src": "assets/images/por-que-mentimos-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 17372
+      }
+    },
+    "psicologia-del-desarrollo-2": {
+      "alt": "Psicología del desarrollo 2",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Psicología del desarrollo 2.jpg",
+      "thumb": {
+        "src": "assets/images/psicologia-del-desarrollo-2-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 54702
+      },
+      "detail": {
+        "src": "assets/images/psicologia-del-desarrollo-2-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 108784
+      }
+    },
+    "psicologia-del-desarrollo": {
+      "alt": "Psicología del desarrollo",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Psicología del desarrollo.jpg",
+      "thumb": {
+        "src": "assets/images/psicologia-del-desarrollo-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 24688
+      },
+      "detail": {
+        "src": "assets/images/psicologia-del-desarrollo-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 45718
+      }
+    },
+    "psicoterapias-en-argentina": {
+      "alt": "Psicoterapias en Argentina",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Psicoterapias en Argentina.jpg",
+      "thumb": {
+        "src": "assets/images/psicoterapias-en-argentina-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 11772
+      },
+      "detail": {
+        "src": "assets/images/psicoterapias-en-argentina-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 20554
+      }
+    },
+    "que-es-la-inteligencia": {
+      "alt": "Qué es la inteligencia",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Tapas Editorial Penguin/Qué es la inteligencia.jpg",
+      "thumb": {
+        "src": "assets/images/que-es-la-inteligencia-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 12948
+      },
+      "detail": {
+        "src": "assets/images/que-es-la-inteligencia-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 24190
+      }
     }
   },
   "documents": [
