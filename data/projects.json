@@ -1248,14 +1248,14 @@
       "client": null,
       "year": null,
       "description": null,
-      "cover": "adm-casco",
+      "cover": "video-adm-mineria-en-argentina",
       "images": [],
       "comparisons": [],
       "videos": [
         {
           "title": "Aprendamos de Minería - Minería en Argentina",
           "youtubeUrl": "https://www.youtube.com/watch?v=4U1IkK3vXHE",
-          "poster": "adm-casco",
+          "poster": "video-adm-mineria-en-argentina",
           "orientation": "landscape"
         }
       ],
@@ -1267,7 +1267,7 @@
     },
     {
       "id": "edicion-de-video--blues-express-stagger-lee-promo-reel",
-      "title": "Blues Express - Stagger Lee Promo Reel",
+      "title": "Stagger Lee",
       "categories": [
         "edicion-de-video"
       ],
@@ -1278,15 +1278,15 @@
       "client": null,
       "year": null,
       "description": null,
-      "cover": "blues-express-stagger-lee",
+      "cover": "video-stagger-lee-visual",
       "images": [],
       "comparisons": [],
       "videos": [
         {
-          "title": "Blues Express - Stagger Lee Promo Reel",
-          "youtubeUrl": null,
-          "poster": "blues-express-stagger-lee",
-          "orientation": "portrait"
+          "title": "Stagger Lee",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Vqx1JQEBErU",
+          "poster": "video-stagger-lee-visual",
+          "orientation": "landscape"
         }
       ],
       "documents": []
@@ -1304,14 +1304,14 @@
       "client": null,
       "year": null,
       "description": null,
-      "cover": "club-nigeria-partes-desiguales",
+      "cover": "video-club-nigeria-por-donde-nacer",
       "images": [],
       "comparisons": [],
       "videos": [
         {
           "title": "Club Nigeria - Por donde nacer",
           "youtubeUrl": "https://www.youtube.com/watch?v=bHtedTPR-Bg",
-          "poster": "club-nigeria-partes-desiguales",
+          "poster": "video-club-nigeria-por-donde-nacer",
           "orientation": "landscape"
         }
       ],
@@ -2074,6 +2074,85 @@
       "comparisons": [],
       "videos": [],
       "documents": []
+    },
+    {
+      "id": "edicion-de-video--statesboro-blues",
+      "title": "Statesboro Blues",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Statesboro Blues.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "video-statesboro-blues",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Statesboro Blues",
+          "poster": "video-statesboro-blues",
+          "orientation": "landscape",
+          "youtubeUrl": "https://www.youtube.com/watch?v=hrI62QZyPUg"
+        }
+      ],
+      "documents": [],
+      "galleryOnly": true
+    },
+    {
+      "id": "edicion-de-video--institucional-dia-de-la-mineria",
+      "title": "Institucional Día de la Minería - Secretaría de Minería de la Nación",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [
+        "Edición de video/Día de la Minería - Secretaría de Minería de la Nación.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "video-dia-de-la-mineria",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Institucional Día de la Minería - Secretaría de Minería de la Nación",
+          "poster": "video-dia-de-la-mineria",
+          "orientation": "landscape",
+          "youtubeUrl": "https://www.youtube.com/watch?v=1ovSbXmbbPQ"
+        }
+      ],
+      "documents": [],
+      "galleryOnly": true
+    },
+    {
+      "id": "edicion-de-video--reel-blues-express-en-spotify",
+      "title": "Reel Blues Express en Spotify",
+      "categories": [
+        "edicion-de-video"
+      ],
+      "sourceFolder": "Edición de video",
+      "sourceFiles": [],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "video-blues-express-spotify",
+      "images": [],
+      "comparisons": [],
+      "videos": [
+        {
+          "title": "Reel Blues Express en Spotify",
+          "poster": "video-blues-express-spotify",
+          "orientation": "portrait",
+          "instagramUrl": "https://www.instagram.com/p/C-DMWbqxGRo/"
+        }
+      ],
+      "documents": [],
+      "galleryOnly": true
     }
   ],
   "featuredProjectIds": [

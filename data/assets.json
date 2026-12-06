@@ -1288,24 +1288,6 @@
         "bytes": 37690
       }
     },
-    "adm-casco": {
-      "alt": "Casco minero · Aprendamos de Minería",
-      "width": 336,
-      "height": 336,
-      "origin": "supplied-cover",
-      "thumb": {
-        "src": "assets/images/adm-casco-thumb.webp",
-        "width": 336,
-        "height": 336,
-        "bytes": 3798
-      },
-      "detail": {
-        "src": "assets/images/adm-casco-detail.webp",
-        "width": 336,
-        "height": 336,
-        "bytes": 4754
-      }
-    },
     "pasajero-no-te-busco-portada": {
       "alt": "No te busco en ningún lugar normal · Pasajero Infinito",
       "width": 1920,
@@ -1898,6 +1880,115 @@
         "width": 700,
         "height": 1000,
         "bytes": 24190
+      }
+    },
+    "video-adm-mineria-en-argentina": {
+      "alt": "Aprendamos de Minería - Minería en Argentina",
+      "width": 1617,
+      "height": 907,
+      "sourcePath": "Edición de video/Aprendamos de Minería - Minería en Argentina (video educativo).png",
+      "thumb": {
+        "src": "assets/images/video-adm-mineria-en-argentina-thumb.webp",
+        "width": 640,
+        "height": 359,
+        "bytes": 23692
+      },
+      "detail": {
+        "src": "assets/images/video-adm-mineria-en-argentina-detail.webp",
+        "width": 1600,
+        "height": 897,
+        "bytes": 102768
+      }
+    },
+    "video-stagger-lee-visual": {
+      "alt": "Stagger Lee",
+      "width": 1920,
+      "height": 1080,
+      "sourcePath": "Edición de video/Blues Express - Stagger Lee (visual).jpg",
+      "thumb": {
+        "src": "assets/images/video-stagger-lee-visual-thumb.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 25512
+      },
+      "detail": {
+        "src": "assets/images/video-stagger-lee-visual-detail.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 142844
+      }
+    },
+    "video-club-nigeria-por-donde-nacer": {
+      "alt": "Club Nigeria - Por donde nacer",
+      "width": 1917,
+      "height": 906,
+      "sourcePath": "Edición de video/Club Nigeria - Por Donde Nacer.png",
+      "thumb": {
+        "src": "assets/images/video-club-nigeria-por-donde-nacer-thumb.webp",
+        "width": 640,
+        "height": 302,
+        "bytes": 15502
+      },
+      "detail": {
+        "src": "assets/images/video-club-nigeria-por-donde-nacer-detail.webp",
+        "width": 1600,
+        "height": 756,
+        "bytes": 72148
+      }
+    },
+    "video-dia-de-la-mineria": {
+      "alt": "Institucional Día de la Minería - Secretaría de Minería de la Nación",
+      "width": 1305,
+      "height": 725,
+      "sourcePath": "Edición de video/Día de la Minería - Secretaría de Minería de la Nación.png",
+      "thumb": {
+        "src": "assets/images/video-dia-de-la-mineria-thumb.webp",
+        "width": 640,
+        "height": 356,
+        "bytes": 13102
+      },
+      "detail": {
+        "src": "assets/images/video-dia-de-la-mineria-detail.webp",
+        "width": 1305,
+        "height": 725,
+        "bytes": 35326
+      }
+    },
+    "video-statesboro-blues": {
+      "alt": "Statesboro Blues",
+      "width": 1305,
+      "height": 732,
+      "sourcePath": "Edición de video/Statesboro Blues.png",
+      "thumb": {
+        "src": "assets/images/video-statesboro-blues-thumb.webp",
+        "width": 640,
+        "height": 359,
+        "bytes": 21622
+      },
+      "detail": {
+        "src": "assets/images/video-statesboro-blues-detail.webp",
+        "width": 1305,
+        "height": 732,
+        "bytes": 56548
+      }
+    },
+    "video-blues-express-spotify": {
+      "alt": "Reel Blues Express en Spotify",
+      "width": 423,
+      "height": 751,
+      "origin": "video-still",
+      "sourceUrl": "https://www.instagram.com/p/C-DMWbqxGRo/",
+      "thumb": {
+        "src": "assets/images/video-blues-express-spotify-thumb.webp",
+        "width": 360,
+        "height": 640,
+        "bytes": 27028
+      },
+      "detail": {
+        "src": "assets/images/video-blues-express-spotify-detail.webp",
+        "width": 423,
+        "height": 751,
+        "bytes": 38724
       }
     }
   },

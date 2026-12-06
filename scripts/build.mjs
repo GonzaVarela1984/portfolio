@@ -78,12 +78,13 @@ const youtubeID = value => {
   if (/^[\w-]{11}$/.test(value)) return value;
   try {const u=new URL(value); if(!['www.youtube.com','youtube.com','m.youtube.com','youtu.be'].includes(u.hostname)) return null; const id=u.hostname==='youtu.be'?u.pathname.split('/')[1] : u.searchParams.get('v') || u.pathname.split('/')[2]; return /^[\w-]{11}$/.test(id||'')?id:null;}catch{return null;}
 };
-for (let i=0;i<data.projects.length;i++) {
-  const p = data.projects[i];
+const detailProjects = data.projects.filter(p=>!p.galleryOnly);
+for (let i=0;i<detailProjects.length;i++) {
+  const p = detailProjects[i];
   if (!/^[a-z0-9-]+$/.test(p.id)) throw new Error('ID no válido');
   const base='../../';
-  const previous=data.projects[(i-1+data.projects.length)%data.projects.length];
-  const next=data.projects[(i+1)%data.projects.length];
+  const previous=detailProjects[(i-1+detailProjects.length)%detailProjects.length];
+  const next=detailProjects[(i+1)%detailProjects.length];
   const comparisons=p.comparisons.map((c,n)=>comparisonMarkup(c,'detail-'+n,base)).join('');
   const videos=p.videos.map(v=>{
     const id=youtubeID(v.youtubeUrl);
@@ -97,4 +98,4 @@ for (let i=0;i<data.projects.length;i++) {
   const dir=path.join(root,'proyectos',p.id);fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(path.join(dir,'index.html'),shell({base,title:p.title+' · Gonzalo Varela',description:p.description||p.title+' · '+labels(p).join(', ')+' · Portfolio de Gonzalo Varela.',content}));
 }
-console.log(`Generadas: inicio + ${data.projects.length} páginas de proyecto.`);
+console.log(`Generadas: inicio + ${detailProjects.length} páginas de proyecto; ${data.projects.length-detailProjects.length} trabajos solo en galería.`);
