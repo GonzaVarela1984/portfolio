@@ -1359,6 +1359,312 @@
         "bytes": 67234
       },
       "sourcePath": "Portadas álbumes/Pasajero Infinito - No Te Busco En Ningún Lugar Normal.png"
+    },
+    "un-fuego-verde-clarividencia": {
+      "alt": "Un Fuego Verde - Clarividencia",
+      "width": 3000,
+      "height": 3000,
+      "sourcePath": "Portadas álbumes/Un Fuego Verde - Clarividencia.jpg",
+      "thumb": {
+        "src": "assets/images/un-fuego-verde-clarividencia-thumb.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 24216
+      },
+      "detail": {
+        "src": "assets/images/un-fuego-verde-clarividencia-detail.webp",
+        "width": 1600,
+        "height": 1600,
+        "bytes": 205800
+      }
+    },
+    "cerdos-y-peces": {
+      "alt": "Cerdos y Peces",
+      "width": 752,
+      "height": 705,
+      "sourcePath": "Logos/Cerdos y Peces.png",
+      "thumb": {
+        "src": "assets/images/cerdos-y-peces-thumb.webp",
+        "width": 640,
+        "height": 600,
+        "bytes": 11996
+      },
+      "detail": {
+        "src": "assets/images/cerdos-y-peces-detail.webp",
+        "width": 752,
+        "height": 705,
+        "bytes": 15928
+      }
+    },
+    "la-casa-pilar": {
+      "alt": "La Casa Pilar",
+      "width": 1643,
+      "height": 1796,
+      "sourcePath": "Logos/La Casa Pilar.png",
+      "thumb": {
+        "src": "assets/images/la-casa-pilar-thumb.webp",
+        "width": 585,
+        "height": 640,
+        "bytes": 21510
+      },
+      "detail": {
+        "src": "assets/images/la-casa-pilar-detail.webp",
+        "width": 1464,
+        "height": 1600,
+        "bytes": 55380
+      }
+    },
+    "mesa-de-trabajo-2-copia-5-100": {
+      "alt": "Mesa de trabajo 2 copia 5-100",
+      "width": 456,
+      "height": 472,
+      "sourcePath": "Logos/Mesa de trabajo 2 copia 5-100.jpg",
+      "thumb": {
+        "src": "assets/images/mesa-de-trabajo-2-copia-5-100-thumb.webp",
+        "width": 456,
+        "height": 472,
+        "bytes": 1596
+      },
+      "detail": {
+        "src": "assets/images/mesa-de-trabajo-2-copia-5-100-detail.webp",
+        "width": 456,
+        "height": 472,
+        "bytes": 1716
+      }
+    },
+    "3g-blues-band": {
+      "alt": "3G Blues Band",
+      "width": 1080,
+      "height": 1350,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/3G Blues Band.png",
+      "thumb": {
+        "src": "assets/images/3g-blues-band-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 30482
+      },
+      "detail": {
+        "src": "assets/images/3g-blues-band-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 103428
+      }
+    },
+    "afiche-pelicula-goodbye-lenin": {
+      "alt": "Afiche película Goodbye Lenin",
+      "width": 3508,
+      "height": 4961,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Afiche película Goodbye Lenin.jpg",
+      "thumb": {
+        "src": "assets/images/afiche-pelicula-goodbye-lenin-thumb.webp",
+        "width": 453,
+        "height": 640,
+        "bytes": 44498
+      },
+      "detail": {
+        "src": "assets/images/afiche-pelicula-goodbye-lenin-detail.webp",
+        "width": 1131,
+        "height": 1600,
+        "bytes": 188424
+      }
+    },
+    "alquimia-al-amanecer": {
+      "alt": "Alquimia al amanecer",
+      "width": 1080,
+      "height": 1350,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Alquimia al amanecer.png",
+      "thumb": {
+        "src": "assets/images/alquimia-al-amanecer-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 50114
+      },
+      "detail": {
+        "src": "assets/images/alquimia-al-amanecer-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 181490
+      }
+    },
+    "flyer-pasajero-infinito-alternativo-2": {
+      "alt": "Flyer Pasajero Infinito alternativo 2",
+      "width": 1080,
+      "height": 1350,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito alternativo 2.jpg",
+      "thumb": {
+        "src": "assets/images/flyer-pasajero-infinito-alternativo-2-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 95356
+      },
+      "detail": {
+        "src": "assets/images/flyer-pasajero-infinito-alternativo-2-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 382552
+      }
+    },
+    "flyer-pasajero-infinito-alternativo": {
+      "alt": "Flyer Pasajero Infinito alternativo",
+      "width": 1080,
+      "height": 1350,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito alternativo.jpg",
+      "thumb": {
+        "src": "assets/images/flyer-pasajero-infinito-alternativo-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 104676
+      },
+      "detail": {
+        "src": "assets/images/flyer-pasajero-infinito-alternativo-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 407926
+      }
+    },
+    "flyer-pasajero-infinito": {
+      "alt": "Flyer Pasajero Infinito",
+      "width": 1080,
+      "height": 1350,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito.jpg",
+      "thumb": {
+        "src": "assets/images/flyer-pasajero-infinito-thumb.webp",
+        "width": 512,
+        "height": 640,
+        "bytes": 75624
+      },
+      "detail": {
+        "src": "assets/images/flyer-pasajero-infinito-detail.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 327830
+      }
+    },
+    "spotify-donde-no-muera": {
+      "alt": "spotify donde no muera",
+      "width": 1080,
+      "height": 1920,
+      "sourcePath": "Diseño Gráfico - Flyers - Posters - Otros/spotify donde no muera.png",
+      "thumb": {
+        "src": "assets/images/spotify-donde-no-muera-thumb.webp",
+        "width": 360,
+        "height": 640,
+        "bytes": 39284
+      },
+      "detail": {
+        "src": "assets/images/spotify-donde-no-muera-detail.webp",
+        "width": 900,
+        "height": 1600,
+        "bytes": 142372
+      }
+    },
+    "a-pattern-language": {
+      "alt": "A pattern language",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/A pattern language.png",
+      "thumb": {
+        "src": "assets/images/a-pattern-language-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 32612
+      },
+      "detail": {
+        "src": "assets/images/a-pattern-language-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 75722
+      }
+    },
+    "complejidad-y-contradiccion": {
+      "alt": "Complejidad y contradicción",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/Complejidad y contradicción.png",
+      "thumb": {
+        "src": "assets/images/complejidad-y-contradiccion-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 27406
+      },
+      "detail": {
+        "src": "assets/images/complejidad-y-contradiccion-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 59280
+      }
+    },
+    "complexity-and": {
+      "alt": "Complexity and...",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/Complexity and....png",
+      "thumb": {
+        "src": "assets/images/complexity-and-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 20984
+      },
+      "detail": {
+        "src": "assets/images/complexity-and-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 46384
+      }
+    },
+    "elogio-de-las-sombras": {
+      "alt": "Elogio de las sombras",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/Elogio de las sombras.png",
+      "thumb": {
+        "src": "assets/images/elogio-de-las-sombras-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 27264
+      },
+      "detail": {
+        "src": "assets/images/elogio-de-las-sombras-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 57724
+      }
+    },
+    "forma-espacio-y-orden": {
+      "alt": "Forma, espacio y orden",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/Forma, espacio y orden.jpg",
+      "thumb": {
+        "src": "assets/images/forma-espacio-y-orden-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 22438
+      },
+      "detail": {
+        "src": "assets/images/forma-espacio-y-orden-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 52802
+      }
+    },
+    "the-works": {
+      "alt": "The works",
+      "width": 700,
+      "height": 1000,
+      "sourcePath": "Libros de Arquitectura/The works.png",
+      "thumb": {
+        "src": "assets/images/the-works-thumb.webp",
+        "width": 448,
+        "height": 640,
+        "bytes": 105596
+      },
+      "detail": {
+        "src": "assets/images/the-works-detail.webp",
+        "width": 700,
+        "height": 1000,
+        "bytes": 261190
+      }
     }
   },
   "documents": [

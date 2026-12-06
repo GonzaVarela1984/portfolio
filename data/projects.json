@@ -37,7 +37,7 @@
       "id": "portadas-albumes",
       "label": "Portadas álbumes",
       "sourceFolder": "Portadas álbumes",
-      "description": ""
+      "description": "Portadas de álbumes creadas para diversas bandas argentinas. Cada proyecto presenta un enfoque distinto consensuado con los artistas. Las portadas navegan entre la edición fotográfica (Pasajero Infinito \"No te busco en ningún lugar normal\"), el collage digital (Club Nigeria), hasta una aproximación al diseño de mediados de siglo pasado (Blues Express - Gato Negro)."
     },
     {
       "id": "fotomontajes",
@@ -55,7 +55,7 @@
       "id": "portadas-playstation",
       "label": "Portadas Playstation",
       "sourceFolder": "Portadas Playstation",
-      "description": ""
+      "description": "Abro una nueva muestra de trabajos. Esta vez me propuse reeditar algunos covers de viejos juegos de playstation 1. \r\n\r\nSiempre fui fanático de las películas de terror y, en consecuencia, de los videojuegos del mismo género. Como premisa, siempre intenté lograr versiones mas sangrientas que los covers originales."
     },
     {
       "id": "diseno-grafico-flyers-posters-otros",
@@ -85,13 +85,19 @@
       "id": "cine-de-terror-afiches",
       "label": "Cine de Terror (afiches)",
       "sourceFolder": "Cine de Terror (afiches)",
-      "description": ""
+      "description": "Comparto una nueva serie de afiches inspirados en grandes películas de terror que marcaron mi amor por el género."
     },
     {
       "id": "in-reid-miles-style",
       "label": "In Reid Miles style",
       "sourceFolder": "In Reid Miles style",
-      "description": ""
+      "description": "Reid Miles fue un diseñador gráfico y fotógrafo estadounidense reconocido por sus icónicas portadas para la discográfica de jazz Blue Note.\r\n\r\nMis gustos y estudios en el ámbito musical me llevaron primero a la música jazz, y luego a su estética. Es allí donde reparo en el trabajo de este artista visual que acompañó una época dorada del género con su impronta inconfundible. Me tomé el atrevimiento de trasladar algo de sus formas al rock nacional. \r\n"
+    },
+    {
+      "id": "libros-de-arquitectura",
+      "label": "Libros de arquitectura",
+      "sourceFolder": "Libros de Arquitectura",
+      "description": "Inspirado en el diseño gráfico de mitad del siglo XX, en especial por el trabajo realizado por la editorial Penguin, he pasado algún tiempo diseñando una decena de portadas de libros fake.\r\n\r\nEl desafío fue diferente en cada diseño. En algunos casos busqué representar directamente el significado del título del libro, en otros opté por representaciones que pueden estar un poco más alejadas del mismo, y en no pocas ocasiones, elegí interpretaciones muy libres.\r\n\r\nEn cuanto a los nombres de los textos, me apoyé en una publicación online que hace referencia a \"Los 35 mejores libros de psicología que no puedes perderte\". Sin juzgar el contenido del post, solamente lo utilicé como proveedor de ideas para la concreción de esta línea de trabajo.\r\n\r\nTengo una particular predilección por este tipo de diseños y no quise dejar pasar la oportunidad de desarrollar algunas ideas basados ellos.\r\n"
     }
   ],
   "projects": [
@@ -280,6 +286,25 @@
       "year": null,
       "description": null,
       "cover": "pezones-cardozo-mi-genio-amor",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "portadas-albumes--un-fuego-verde-clarividencia",
+      "title": "Un Fuego Verde - Clarividencia",
+      "categories": [
+        "portadas-albumes"
+      ],
+      "sourceFolder": "Portadas álbumes",
+      "sourceFiles": [
+        "Portadas álbumes/Un Fuego Verde - Clarividencia.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "un-fuego-verde-clarividencia",
       "images": [],
       "comparisons": [],
       "videos": [],
@@ -595,6 +620,63 @@
       "videos": [],
       "documents": [],
       "coverStyle": "light"
+    },
+    {
+      "id": "logos--cerdos-y-peces",
+      "title": "Cerdos y Peces",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Cerdos y Peces.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "cerdos-y-peces",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "logos--la-casa-pilar",
+      "title": "La Casa Pilar",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/La Casa Pilar.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "la-casa-pilar",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "logos--mesa-de-trabajo-2-copia-5-100",
+      "title": "Mesa de trabajo 2 copia 5-100",
+      "categories": [
+        "logos"
+      ],
+      "sourceFolder": "Logos",
+      "sourceFiles": [
+        "Logos/Mesa de trabajo 2 copia 5-100.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "mesa-de-trabajo-2-copia-5-100",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
     },
     {
       "id": "portadas-playstation--dino-crisis",
@@ -1009,6 +1091,139 @@
       "year": null,
       "description": null,
       "cover": "visual-yt-blues-express",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--3g-blues-band",
+      "title": "3G Blues Band",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/3G Blues Band.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "3g-blues-band",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--afiche-pelicula-goodbye-lenin",
+      "title": "Afiche película Goodbye Lenin",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Afiche película Goodbye Lenin.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "afiche-pelicula-goodbye-lenin",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--alquimia-al-amanecer",
+      "title": "Alquimia al amanecer",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Alquimia al amanecer.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "alquimia-al-amanecer",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--flyer-pasajero-infinito-alternativo-2",
+      "title": "Flyer Pasajero Infinito alternativo 2",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito alternativo 2.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "flyer-pasajero-infinito-alternativo-2",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--flyer-pasajero-infinito-alternativo",
+      "title": "Flyer Pasajero Infinito alternativo",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito alternativo.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "flyer-pasajero-infinito-alternativo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--flyer-pasajero-infinito",
+      "title": "Flyer Pasajero Infinito",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/Flyer Pasajero Infinito.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "flyer-pasajero-infinito",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "diseno-grafico-flyers-posters-otros--spotify-donde-no-muera",
+      "title": "spotify donde no muera",
+      "categories": [
+        "diseno-grafico-flyers-posters-otros"
+      ],
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "sourceFiles": [
+        "Diseño Gráfico - Flyers - Posters - Otros/spotify donde no muera.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "spotify-donde-no-muera",
       "images": [],
       "comparisons": [],
       "videos": [],
@@ -1488,6 +1703,120 @@
       "year": null,
       "description": null,
       "cover": "silver-sorgo",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--a-pattern-language",
+      "title": "A pattern language",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/A pattern language.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "a-pattern-language",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--complejidad-y-contradiccion",
+      "title": "Complejidad y contradicción",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/Complejidad y contradicción.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "complejidad-y-contradiccion",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--complexity-and",
+      "title": "Complexity and...",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/Complexity and....png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "complexity-and",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--elogio-de-las-sombras",
+      "title": "Elogio de las sombras",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/Elogio de las sombras.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "elogio-de-las-sombras",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--forma-espacio-y-orden",
+      "title": "Forma, espacio y orden",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/Forma, espacio y orden.jpg"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "forma-espacio-y-orden",
+      "images": [],
+      "comparisons": [],
+      "videos": [],
+      "documents": []
+    },
+    {
+      "id": "libros-de-arquitectura--the-works",
+      "title": "The works",
+      "categories": [
+        "libros-de-arquitectura"
+      ],
+      "sourceFolder": "Libros de Arquitectura",
+      "sourceFiles": [
+        "Libros de Arquitectura/The works.png"
+      ],
+      "client": null,
+      "year": null,
+      "description": null,
+      "cover": "the-works",
       "images": [],
       "comparisons": [],
       "videos": [],
