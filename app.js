@@ -54,6 +54,8 @@
       if(!filters.some(b=>b.dataset.filter===category))category='inicio';
       filters.forEach(b=>{const on=b.dataset.filter===category;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
       if(selected)selected.textContent=filters.find(b=>b.dataset.filter===category).textContent.trim();
+      const description=$('[data-category-description]');
+      if(description){const text=category==='inicio'?'':(filters.find(b=>b.dataset.filter===category).dataset.description||'').trim();description.textContent=text;description.hidden=!text;}
       (category==='inicio'?featuredOrder:categoryOrder).forEach(card=>grid.appendChild(card));
       let count=0;
       cards.forEach(c=>{const show=category==='inicio'?Number(c.dataset.featuredOrder)>0:c.dataset.categories.split(' ').includes(category);c.hidden=!show;if(show)count++;});
@@ -73,14 +75,40 @@
   }
   $$('[data-back-to-gallery]').forEach(a=>{const category=stored('portfolio-filter');if(category&&category!=='inicio'){const url=new URL(a.href);url.searchParams.set('categoria',category);a.href=url.href;}});
 
-  $$('[data-comparison]').forEach(input=>{const comparison=$('.comparison',input.closest('.comparison-block'));input.addEventListener('input',()=>comparison.style.setProperty('--position',input.value+'%'));});
+  const bindComparisons=root=>$$('[data-comparison]',root).forEach(input=>{const comparison=$('.comparison',input.closest('.comparison-block'));input.addEventListener('input',()=>comparison.style.setProperty('--position',input.value+'%'));});
+  bindComparisons(document);
 
-  const dialog=$('.lightbox'), viewer=$('.lightbox-image'), caption=$('.lightbox-caption');
+  const dialog=$('.lightbox'), viewer=$('.lightbox-image'), caption=$('.lightbox-caption'), extra=$('.lightbox-extra');
   if(dialog&&typeof dialog.showModal==='function'){
-    $$('[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();viewer.src=a.href;viewer.alt=a.dataset.caption||'';caption.textContent=a.dataset.caption||'';dialog.showModal();document.body.classList.add('modal-open');}));
+    let opener=null,position=null;
+    const openViewer=trigger=>{
+      if(dialog.open)return;
+      opener=trigger;position={x:window.scrollX,y:window.scrollY};
+      dialog.showModal();document.body.classList.add('modal-open');
+    };
+    const bindImages=root=>$$('[data-lightbox]',root).forEach(a=>a.addEventListener('click',e=>{
+      e.preventDefault();
+      if(extra){extra.hidden=true;extra.replaceChildren();}
+      viewer.hidden=false;viewer.src=a.href;viewer.alt=a.dataset.caption||'';caption.textContent=a.dataset.caption||'';
+      openViewer(a);
+    }));
+    bindImages(document);
+    $$('[data-lightbox-comparison]').forEach(button=>button.addEventListener('click',()=>{
+      const template=document.getElementById(button.dataset.lightboxComparison);
+      if(!template||!extra)return;
+      extra.replaceChildren(template.content.cloneNode(true));extra.hidden=false;
+      viewer.hidden=true;viewer.removeAttribute('src');caption.textContent=button.dataset.caption||'Antes y después';
+      bindComparisons(extra);bindImages(extra);openViewer(button);
+    }));
     $('.lightbox-close').addEventListener('click',()=>dialog.close());
     dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
-    dialog.addEventListener('close',()=>{document.body.classList.remove('modal-open');viewer.removeAttribute('src');});
+    dialog.addEventListener('close',()=>{
+      document.body.classList.remove('modal-open');viewer.removeAttribute('src');viewer.hidden=false;
+      if(extra){extra.hidden=true;extra.replaceChildren();}
+      opener?.focus({preventScroll:true});
+      if(position&&(window.scrollX!==position.x||window.scrollY!==position.y))window.scrollTo({left:position.x,top:position.y,behavior:'instant'});
+      opener=null;position=null;
+    });
   }
 
   $$('[data-youtube]').forEach(button=>button.addEventListener('click',()=>{

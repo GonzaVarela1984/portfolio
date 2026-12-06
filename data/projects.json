@@ -36,52 +36,62 @@
     {
       "id": "portadas-albumes",
       "label": "Portadas álbumes",
-      "sourceFolder": "Portadas álbumes"
+      "sourceFolder": "Portadas álbumes",
+      "description": ""
     },
     {
       "id": "fotomontajes",
       "label": "Fotomontaje",
-      "sourceFolder": "fotomontajes"
+      "sourceFolder": "fotomontajes",
+      "description": ""
     },
     {
       "id": "logos",
       "label": "Logos",
-      "sourceFolder": "Logos"
+      "sourceFolder": "Logos",
+      "description": ""
     },
     {
       "id": "portadas-playstation",
       "label": "Portadas Playstation",
-      "sourceFolder": "Portadas Playstation"
+      "sourceFolder": "Portadas Playstation",
+      "description": ""
     },
     {
       "id": "diseno-grafico-flyers-posters-otros",
       "label": "Diseño Gráfico - Flyers - Posters - Otros",
-      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros"
+      "sourceFolder": "Diseño Gráfico - Flyers - Posters - Otros",
+      "description": ""
     },
     {
       "id": "edicion-de-video",
       "label": "Edición de video",
-      "sourceFolder": "Edición de video"
+      "sourceFolder": "Edición de video",
+      "description": ""
     },
     {
       "id": "diseno-editorial",
       "label": "Diseño editorial",
-      "sourceFolder": "Diseño editorial"
+      "sourceFolder": "Diseño editorial",
+      "description": ""
     },
     {
       "id": "brutalismo",
       "label": "Brutalismo",
-      "sourceFolder": "Brutalismo"
+      "sourceFolder": "Brutalismo",
+      "description": ""
     },
     {
       "id": "cine-de-terror-afiches",
       "label": "Cine de Terror (afiches)",
-      "sourceFolder": "Cine de Terror (afiches)"
+      "sourceFolder": "Cine de Terror (afiches)",
+      "description": ""
     },
     {
       "id": "in-reid-miles-style",
       "label": "In Reid Miles style",
-      "sourceFolder": "In Reid Miles style"
+      "sourceFolder": "In Reid Miles style",
+      "description": ""
     }
   ],
   "projects": [
