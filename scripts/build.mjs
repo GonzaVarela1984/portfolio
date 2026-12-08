@@ -34,9 +34,13 @@ const shell = ({base, title, description, content, home=false}) => `<!doctype ht
 <html lang="es-AR" id="top"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${base}styles.css?v=${assetVersions.css}"><script src="${base}app.js?v=${assetVersions.js}" defer></script></head><body>${header(base,home)}${content}${footer(base)}<dialog class="lightbox" aria-label="Imagen ampliada"><div class="lightbox-bar"><p class="lightbox-caption"></p><button class="lightbox-close" type="button" autofocus>Cerrar</button></div><img class="lightbox-image" alt=""><div class="lightbox-extra" hidden></div></dialog></body></html>\n`;
 const card = (p, i) => {
   const isVideo = p.categories.includes('edicion-de-video');
+  const isPDF = p.categories.includes('diseno-editorial') && p.documents.length === 1;
+  const document = isPDF ? assets.documents.find(d=>d.src.endsWith('/'+p.documents[0]+'.pdf')) : null;
+  if(isPDF && !document)throw new Error('PDF no encontrado: '+p.documents[0]);
   const videoURL = isVideo ? p.videos.map(v => v.youtubeUrl || v.instagramUrl).find(url => safeURL(url, ['https:'])) : null;
   const destination = isVideo
     ? videoURL ? `href="${esc(videoURL)}" target="_blank" rel="noopener noreferrer"` : `role="link" aria-disabled="true" aria-label="${esc(p.title)}: enlace de video pendiente"`
+    : isPDF ? `href="${esc(document.src)}" target="_blank" rel="noopener noreferrer"`
     : `href="${assets.images[p.cover].detail.src}" data-lightbox data-caption="${esc(p.title)}"`;
   const badge = isVideo && !videoURL ? 'Enlace pendiente' : p.videos.length ? 'Video' : '';
   const actions = [
@@ -47,7 +51,7 @@ const card = (p, i) => {
       return `<a class="card-action" href="${d.src}" target="_blank" rel="noopener noreferrer" aria-label="Ver PDF: ${esc(d.title)} (abre en otra pestaña)">Ver PDF</a><a class="card-action" href="${d.src}" download aria-label="Descargar PDF: ${esc(d.title)}">Descargar PDF</a>`;
     })
   ].join('');
-  return `<article class="project-card" data-categories="${p.categories.join(' ')}" data-project-id="${p.id}" data-project-order="${projectRank.get(p.id)}" data-featured-order="${featuredRank.get(p.id)||0}"${featuredRank.has(p.id)?'':' hidden'}><a class="project-card-link" ${destination}><div class="project-cover ${esc(p.coverStyle||'')}">${image(p.cover,'',{thumb:true,eager:i<3,alt:p.title})}${badge?`<span class="media-badge">${badge}</span>`:''}<span class="view-project">${isVideo?'Ver video':'Ver imagen'}</span></div><div class="card-info"><h3>${esc(p.title)}</h3><p>${esc(labels(p)[0])}</p></div></a>${actions?`<div class="card-actions">${actions}</div>`:''}</article>`;
+  return `<article class="project-card" data-categories="${p.categories.join(' ')}" data-project-id="${p.id}" data-project-order="${projectRank.get(p.id)}" data-featured-order="${featuredRank.get(p.id)||0}"${featuredRank.has(p.id)?'':' hidden'}><a class="project-card-link" ${destination}><div class="project-cover ${esc(p.coverStyle||'')}">${image(p.cover,'',{thumb:true,eager:i<3,alt:p.title})}${badge?`<span class="media-badge">${badge}</span>`:''}<span class="view-project">${isVideo?'Ver video':isPDF?'Ver PDF':'Ver imagen'}</span></div><div class="card-info"><h3>${esc(p.title)}</h3><p>${esc(labels(p)[0])}</p></div></a>${actions?`<div class="card-actions">${actions}</div>`:''}</article>`;
 };
 const pending = text => `<span class="pending">${text}</span>`;
 const safeURL = (value, protocols) => {
